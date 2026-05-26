@@ -1,0 +1,25 @@
+section,item,value,note
+audit,headline_relation_form,interaction_expanded_linear_ols,"g(X,N,delta)=intercept+X+N+delta+XN+Xdelta+Ndelta+XNdelta"
+audit,threshold_q,0.2,headline transfer threshold
+audit,train_cells_total,104,pooled SGP_HDB + IRL_PPR market-frame-window cells
+audit,train_cells_SGP_HDB,52,26 cells in 2018-2022 and 26 cells in 2021-2025
+audit,train_cells_IRL_PPR,52,26 cells in 2018-2022 and 26 cells in 2021-2025
+audit,test_cells_FRA_DVF,66,quality-screened held-out France cells; 33 cells in each declared window
+audit,intercept_included,yes,constant term in the fitted transfer relation
+audit,standardized,no,components enter on their observed cell scale
+audit,"clipped_to_[0,1]",no,held-out France headline predictions already remain within the admissible interval
+audit,France_completely_held_out,yes,"no France outcomes used for coefficient estimation, threshold tuning or model selection"
+audit,France_prediction_min,0.046395,minimum held-out France prediction
+audit,France_prediction_max,0.219014,maximum held-out France prediction
+audit,France_holdout_mae,0.011558,headline held-out France MAE for the frozen transfer relation
+audit,France_holdout_rmse,0.018383,headline held-out France RMSE for the frozen transfer relation
+audit,France_holdout_bias,-0.001600,negative values indicate underprediction on average
+audit,train_R2,0.923680,training-cell fit statistic
+coefficient,intercept,-0.274549593108,pooled headline transfer coefficient
+coefficient,X,0.458529332023,pooled headline transfer coefficient
+coefficient,N,0.286939320830,pooled headline transfer coefficient
+coefficient,delta,0.572864787491,pooled headline transfer coefficient
+coefficient,X*N,-0.146571017764,pooled headline transfer coefficient
+coefficient,X*delta,-0.745621548036,pooled headline transfer coefficient
+coefficient,N*delta,-0.457754932916,pooled headline transfer coefficient
+coefficient,X*N*delta,0.799749945929,pooled headline transfer coefficient

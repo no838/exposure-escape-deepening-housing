@@ -1,0 +1,2 @@
+
+# The key-readout script uses only the Python standard library.

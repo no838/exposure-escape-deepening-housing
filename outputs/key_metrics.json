@@ -1,0 +1,38 @@
+{
+  "france_component_ablation_mae": {
+    "Aggregate Markov": 0.030752,
+    "Fixed-formula pathway": 0.030075,
+    "N + delta": 0.018547,
+    "Smoothed unit Markov": 0.043828,
+    "X + N": 0.02145,
+    "X + N + delta (full g)": 0.011558,
+    "X + delta": 0.018361,
+    "X only (trained exposure transfer)": 0.047436
+  },
+  "frozen_transfer_audit": {
+    "france_holdout_mae": 0.011558,
+    "france_prediction_max": 0.219014,
+    "france_prediction_min": 0.046395,
+    "test_cells_FRA_DVF": 66,
+    "train_cells_IRL_PPR": 52,
+    "train_cells_SGP_HDB": 52,
+    "train_cells_total": 104
+  },
+  "monitoring_screen": {
+    "false_discovery_rate": {
+      "exposure_only": 0.7904761904761904,
+      "markov_retention": 0.4523809523809524,
+      "past_persistence": 0.4047619047619048,
+      "pathway_score": 0.37142857142857144
+    },
+    "group_mode": "within_market",
+    "precision_at_20pct": {
+      "exposure_only": 0.20952380952380953,
+      "markov_retention": 0.5476190476190476,
+      "past_persistence": 0.5952380952380952,
+      "pathway_score": 0.6285714285714286
+    },
+    "sample_definition": "strict_public_core",
+    "threshold": "0.2"
+  }
+}

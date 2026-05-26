@@ -1,0 +1,6 @@
+
+source_group,redistributed,repository_representation,access_note
+Singapore HDB resale,no,derived frame-window tables,download from official data.gov.sg portal
+Ireland Residential Property Price Register,no,derived frame-window tables,download from official PSRA register
+France DVF/DVF+,no,quality-screened derived frame-window tables,download from official data.gouv.fr portals and respect legal restrictions
+China community and transaction-detail validation,no,non-identifying aggregate validation summaries,raw address-level or transaction-detail records are not redistributed

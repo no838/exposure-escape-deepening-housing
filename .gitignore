@@ -1,0 +1,6 @@
+
+__pycache__/
+.DS_Store
+outputs/*.tmp
+*.log
+.generated_by_top_journal_public_release
