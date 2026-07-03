@@ -1,0 +1,14 @@
+layer,metric,value
+raw listing-support layer,raw_listing_month_rows,2375958
+raw listing-support layer,cities_after_filtering,122
+raw listing-support layer,location_disambiguated_community_identifiers,217306
+quality-gated pathway discovery layer,quality_gated_2018_2022_communities,64887
+quality-gated pathway discovery layer,ever_lower10_communities,10665
+quality-gated pathway discovery layer,persistent3plus_communities,2235
+transition-history gate,transition_histories,1651
+transition-history gate,eligible_one_step_histories,1522
+transition-history gate,persistent_bottom_3plus_histories,778
+completed-transaction validation layer,transaction_detail_rows,1123054
+completed-transaction validation layer,transaction_window_rows_2018_2022,565091
+completed-transaction validation layer,validation_cities,6
+completed-transaction validation layer,matched_transaction_communities_2018_2022,26597

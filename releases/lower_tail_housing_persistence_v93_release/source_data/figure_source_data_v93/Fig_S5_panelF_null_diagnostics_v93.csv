@@ -1,0 +1,7 @@
+outcome,null_type,null_p025,null_p50,null_p975,observed_coef_interaction,empirical_pvalue,null_label,group
+non_escape,shuffle_intensity_within_market_window,-0.0578947513966097,-0.0010375611258572,0.0467206751843993,-0.0614533175014242,0.0269730269730269,Shuffle intensity,Non-escape contrast
+non_escape,permute_vulnerability_across_frames_within_market,-0.0490595450371144,-0.0002418230220028,0.0500301201645919,-0.0614533175014242,0.0169830169830169,Permute vulnerability,Non-escape contrast
+non_escape,permute_outcome_across_frames_within_market_window,-0.070333284652784,-0.0001305650144806,0.0674815234993325,-0.0614533175014242,0.0879120879120879,Permute outcome,Non-escape contrast
+delta_deepening,shuffle_intensity_within_market_window,-0.0829562899327925,-0.0071342275215202,0.068242358470288,-0.0960383317854355,0.0129870129870129,Shuffle intensity,Deepening contrast
+delta_deepening,permute_vulnerability_across_frames_within_market,-0.0844149429268752,-0.0060102641563633,0.063106588482271,-0.0960383317854355,0.0159840159840159,Permute vulnerability,Deepening contrast
+delta_deepening,permute_outcome_across_frames_within_market_window,-0.0762254189949933,-0.0012491558428957,0.0676401065296485,-0.0960383317854355,0.0089910089910089,Permute outcome,Deepening contrast

@@ -1,0 +1,10 @@
+stress_tertile,component,mean,median,q25,q75,n
+low,Exposure burden,0.7086345381526103,1.0,0.4,1.0,249
+low,Repeat intensity,0.5076974564926372,0.5,0.0,1.0,249
+low,Deepening,0.6846720214190094,1.0,0.25,1.0,249
+middle,Exposure burden,0.664190093708166,0.8,0.3333333333333333,1.0,249
+middle,Repeat intensity,0.5137215528781794,0.5,0.0,1.0,249
+middle,Deepening,0.6247657295850066,0.6,0.25,1.0,249
+high,Exposure burden,0.7076666666666668,0.8,0.4,1.0,250
+high,Repeat intensity,0.596,0.75,0.0,1.0,250
+high,Deepening,0.6742666666666667,0.75,0.3333333333333333,1.0,250

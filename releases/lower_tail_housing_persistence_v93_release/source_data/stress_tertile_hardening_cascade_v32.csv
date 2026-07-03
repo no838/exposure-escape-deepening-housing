@@ -1,0 +1,16 @@
+stress_tertile,stage,share,n
+low,Entry,1.0,249
+low,Non-escape,0.5381526104417671,249
+low,Repeat,0.6224899598393574,249
+low,Persistent,0.5100401606425703,249
+low,Continuous P,0.4738955823293173,249
+middle,Entry,1.0,249
+middle,Non-escape,0.5421686746987951,249
+middle,Repeat,0.6546184738955824,249
+middle,Persistent,0.5180722891566265,249
+middle,Continuous P,0.4578313253012048,249
+high,Entry,1.0,250
+high,Non-escape,0.676,250
+high,Repeat,0.744,250
+high,Persistent,0.628,250
+high,Continuous P,0.568,250

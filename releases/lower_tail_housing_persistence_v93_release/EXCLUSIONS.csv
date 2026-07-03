@@ -1,0 +1,25 @@
+path,reason
+06_QA/render_manuscript_v93_contact.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_cover_v93_contact.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-15.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-14.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-13.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-12.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-10.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-11.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/early_warning_lower_tail_housing_manuscript_PNAS_v93.pdf,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-1.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-3.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-2.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-6.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-7.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-5.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-4.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-9.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_manuscript_v93/page-8.png,journal/private or manuscript-render QA not included in public archive
+06_QA/render_cover_v93_lo/cover_letter_PNAS_v93.pdf,journal/private or manuscript-render QA not included in public archive
+06_QA/render_SI_v93/SI_Appendix_PNAS_v93.pdf,journal/private or manuscript-render QA not included in public archive
+01_manuscript/,"article DOCX/PDF files are retained in the local author package, not the public code-data archive"
+02_SI_Appendix/,"SI DOCX/PDF files are retained in the local author package, not the public code-data archive"
+07_submission_materials/cover_letter*,private correspondence excluded
+legacy figure-build scripts,older scripts with temporary build paths excluded
