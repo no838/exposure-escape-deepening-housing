@@ -1,0 +1,73 @@
+label,market_threshold,excess_capture
+Exposure-only,"France
+q=0.1",0.07753593402579935
+Exposure-only,"France
+q=0.2",0.05570880440351415
+Exposure-only,"France
+q=0.3",0.024246916923696897
+Exposure-only,"Ireland
+q=0.1",0.050869285451759005
+Exposure-only,"Ireland
+q=0.2",0.01717987532154515
+Exposure-only,"Ireland
+q=0.3",0.0403558046707356
+Exposure-only,"Singapore
+q=0.1",0.03610409081844285
+Exposure-only,"Singapore
+q=0.2",0.04632436428107865
+Exposure-only,"Singapore
+q=0.3",0.023670261301537453
+Markov retention,"France
+q=0.1",0.0846115202099999
+Markov retention,"France
+q=0.2",0.11468911593780726
+Markov retention,"France
+q=0.3",0.08020358498300535
+Markov retention,"Ireland
+q=0.1",0.0521923131273637
+Markov retention,"Ireland
+q=0.2",0.06294104757909905
+Markov retention,"Ireland
+q=0.3",0.0395583653193962
+Markov retention,"Singapore
+q=0.1",0.0675444143581562
+Markov retention,"Singapore
+q=0.2",0.0477753157459193
+Markov retention,"Singapore
+q=0.3",0.04242038363994645
+Past persistence,"France
+q=0.1",0.16180466385458606
+Past persistence,"France
+q=0.2",0.12079345722053379
+Past persistence,"France
+q=0.3",0.08733093517209994
+Past persistence,"Ireland
+q=0.1",0.09342651321932915
+Past persistence,"Ireland
+q=0.2",0.07805771665127814
+Past persistence,"Ireland
+q=0.3",0.0376594805651599
+Past persistence,"Singapore
+q=0.1",0.061954925648845555
+Past persistence,"Singapore
+q=0.2",0.045221029148231146
+Past persistence,"Singapore
+q=0.3",0.04570955937024605
+Pathway score,"France
+q=0.1",0.161804663854586
+Pathway score,"France
+q=0.2",0.12079345722053375
+Pathway score,"France
+q=0.3",0.0855515975720684
+Pathway score,"Ireland
+q=0.1",0.06515187569484521
+Pathway score,"Ireland
+q=0.2",0.07544836544223116
+Pathway score,"Ireland
+q=0.3",0.0376594805651599
+Pathway score,"Singapore
+q=0.1",0.046576291134926846
+Pathway score,"Singapore
+q=0.2",0.049142086259658796
+Pathway score,"Singapore
+q=0.3",0.03760337970789725

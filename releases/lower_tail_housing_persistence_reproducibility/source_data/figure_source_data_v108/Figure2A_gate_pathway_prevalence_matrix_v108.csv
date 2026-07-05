@@ -1,0 +1,13 @@
+gate,gate_col,pathway_class,n_class,gate_positive,prevalence
+Immediate repeat,immediate_repeat_after_first,One-shot escape,640,0,0.0
+Immediate repeat,immediate_repeat_after_first,Short repeat non-persistent,233,137,0.5879828326180258
+Immediate repeat,immediate_repeat_after_first,Fragmented persistent,80,57,0.7125
+Immediate repeat,immediate_repeat_after_first,Continuous persistent,698,678,0.9713467048710601
+Any repeat,any_repeat_after_first,One-shot escape,640,0,0.0
+Any repeat,any_repeat_after_first,Short repeat non-persistent,233,233,1.0
+Any repeat,any_repeat_after_first,Fragmented persistent,80,80,1.0
+Any repeat,any_repeat_after_first,Continuous persistent,698,698,1.0
+Re-entry after gap,reentry_after_gap,One-shot escape,640,0,0.0
+Re-entry after gap,reentry_after_gap,Short repeat non-persistent,233,96,0.41201716738197425
+Re-entry after gap,reentry_after_gap,Fragmented persistent,80,80,1.0
+Re-entry after gap,reentry_after_gap,Continuous persistent,698,49,0.07020057306590258

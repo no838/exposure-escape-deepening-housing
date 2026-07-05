@@ -1,0 +1,17 @@
+stage,pathway_class,count,stage_total,share
+All histories,One-shot escape,640,1651,0.38764385221078135
+All histories,Short repeat non-persistent,233,1651,0.14112658994548757
+All histories,Fragmented persistent,80,1651,0.04845548152634767
+All histories,Continuous persistent,698,1651,0.4227740763173834
+Any repeat,One-shot escape,129,1140,0.11315789473684211
+Any repeat,Short repeat non-persistent,233,1140,0.2043859649122807
+Any repeat,Fragmented persistent,80,1140,0.07017543859649122
+Any repeat,Continuous persistent,698,1140,0.612280701754386
+Persistent 3+,One-shot escape,0,778,0.0
+Persistent 3+,Short repeat non-persistent,0,778,0.0
+Persistent 3+,Fragmented persistent,80,778,0.10282776349614396
+Persistent 3+,Continuous persistent,698,778,0.897172236503856
+Continuous,One-shot escape,0,698,0.0
+Continuous,Short repeat non-persistent,0,698,0.0
+Continuous,Fragmented persistent,0,698,0.0
+Continuous,Continuous persistent,698,698,1.0

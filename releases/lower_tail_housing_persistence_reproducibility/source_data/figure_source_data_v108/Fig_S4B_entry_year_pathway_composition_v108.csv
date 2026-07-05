@@ -1,0 +1,15 @@
+first_exposure_year,pathway_class,count,total,share
+2018,Continuous persistent,643,1212,0.5305280528052805
+2018,Fragmented persistent,73,1212,0.06023102310231023
+2018,One-shot escape,347,1212,0.2863036303630363
+2018,Short repeat non-persistent,149,1212,0.12293729372937294
+2019,Continuous persistent,39,123,0.3170731707317073
+2019,Fragmented persistent,7,123,0.056910569105691054
+2019,One-shot escape,49,123,0.3983739837398374
+2019,Short repeat non-persistent,28,123,0.22764227642276422
+2020,Continuous persistent,16,113,0.1415929203539823
+2020,One-shot escape,71,113,0.6283185840707964
+2020,Short repeat non-persistent,26,113,0.23008849557522124
+2021,One-shot escape,44,74,0.5945945945945946
+2021,Short repeat non-persistent,30,74,0.40540540540540543
+2022,One-shot escape,129,129,1.0

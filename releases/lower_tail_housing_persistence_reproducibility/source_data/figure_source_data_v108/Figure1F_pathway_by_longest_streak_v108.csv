@@ -1,0 +1,9 @@
+streak_category,pathway_class,count,total,share
+1,Fragmented persistent,6,742,0.008086253369272238
+1,One-shot escape,640,742,0.862533692722372
+1,Short repeat non-persistent,96,742,0.1293800539083558
+2,Fragmented persistent,74,211,0.35071090047393366
+2,Short repeat non-persistent,137,211,0.6492890995260664
+3,Continuous persistent,117,117,1.0
+4,Continuous persistent,71,71,1.0
+5,Continuous persistent,510,510,1.0
