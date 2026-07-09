@@ -1,0 +1,14 @@
+Layer,Metric,Value
+raw listing-support layer,raw listing month rows,2375958
+raw listing-support layer,cities after filtering,122
+raw listing-support layer,location disambiguated community identifiers,217306
+quality-gated pathway discovery layer,quality gated 2018 2022 communities,64887
+quality-gated pathway discovery layer,ever lower10 communities,10665
+quality-gated pathway discovery layer,persistent3plus communities,2235
+transition-history gate,transition histories,1651
+transition-history gate,eligible one step histories,1522
+transition-history gate,persistent bottom 3plus histories,778
+completed-transaction validation layer,transaction detail rows,1123054
+completed-transaction validation layer,transaction window rows 2018 2022,565091
+completed-transaction validation layer,validation cities,6
+completed-transaction validation layer,matched transaction communities 2018 2022,26597

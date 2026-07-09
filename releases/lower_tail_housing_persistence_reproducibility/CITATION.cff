@@ -1,4 +1,12 @@
 cff-version: 1.2.0
-title: "Lower-tail housing persistence reproducibility package"
-message: "If you use these reproducibility materials, cite the archived release DOI."
-type: dataset
+message: "If you use this archive, please cite the associated study and Zenodo record."
+title: "Early warning of durable lower-tail state conversion in urban housing markets"
+authors:
+ - family-names: Zhou
+ given-names: Xi-Yin
+ - family-names: Qiu
+ given-names: Shuntian
+doi: 10.5281/zenodo.21207147
+url: https://github.com/no838/exposure-escape-deepening-housing
+license: MIT
+type: software

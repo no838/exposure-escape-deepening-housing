@@ -1,0 +1,5 @@
+Market,Rows,Frames,Origins,Thresholds,Feature units,Target units
+FRA_DVF,396,33,2,"0.1, 0.2, 0.3",116880,132360
+IRL_PPR,312,26,2,"0.1, 0.2, 0.3",54606,93702
+NYC_DOF,30,5,2,"0.1, 0.2, 0.3",11826,15546
+SGP_HDB,312,26,2,"0.1, 0.2, 0.3",16974,19116

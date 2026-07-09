@@ -1,0 +1,17 @@
+Hardening stage,Pathway class,Count,Stage total,Share
+All histories,One-shot escape,640,1651,0.3876438522107813
+All histories,Short repeat non-persistent,233,1651,0.1411265899454875
+All histories,Fragmented persistent,80,1651,0.0484554815263476
+All histories,Continuous persistent,698,1651,0.4227740763173834
+Any repeat,One-shot escape,129,1140,0.1131578947368421
+Any repeat,Short repeat non-persistent,233,1140,0.2043859649122807
+Any repeat,Fragmented persistent,80,1140,0.0701754385964912
+Any repeat,Continuous persistent,698,1140,0.612280701754386
+Persistent 3+,One-shot escape,0,778,0.0
+Persistent 3+,Short repeat non-persistent,0,778,0.0
+Persistent 3+,Fragmented persistent,80,778,0.1028277634961439
+Persistent 3+,Continuous persistent,698,778,0.897172236503856
+Continuous,One-shot escape,0,698,0.0
+Continuous,Short repeat non-persistent,0,698,0.0
+Continuous,Fragmented persistent,0,698,0.0
+Continuous,Continuous persistent,698,698,1.0

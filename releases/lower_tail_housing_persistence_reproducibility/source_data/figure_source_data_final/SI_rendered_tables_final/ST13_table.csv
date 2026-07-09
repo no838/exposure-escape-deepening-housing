@@ -1,0 +1,17 @@
+Type,Contrast,Design,Estimate,Low,High,Empirical p
+holdout stability,Non-escape contrast,Pooled bootstrap,-0.0614533175014242,-0.1281137413028453,-0.0092545258624422,
+holdout stability,Deepening contrast,Pooled bootstrap,-0.0960383317854355,-0.1623006703100165,-0.024135637621852,
+holdout stability,Non-escape contrast,Leave out IRL_PPR,-0.1067880249729141,,,
+holdout stability,Non-escape contrast,Leave out SGP_HDB,-0.0069019162925837,,,
+holdout stability,Non-escape contrast,Leave out 2018-2022,-0.041886893949986,,,
+holdout stability,Non-escape contrast,Leave out 2021-2025,-0.0885257426473259,,,
+holdout stability,Deepening contrast,Leave out IRL_PPR,-0.0145855993473048,,,
+holdout stability,Deepening contrast,Leave out SGP_HDB,-0.0840903793741959,,,
+holdout stability,Deepening contrast,Leave out 2018-2022,-0.1371438460257402,,,
+holdout stability,Deepening contrast,Leave out 2021-2025,-0.0506076989962096,,,
+null envelope,Non-escape contrast,Shuffle intensity,-0.0614533175014242,-0.0578947513966097,0.0467206751843993,0.0269730269730269
+null envelope,Non-escape contrast,Permute vulnerability,-0.0614533175014242,-0.0490595450371144,0.0500301201645919,0.0169830169830169
+null envelope,Non-escape contrast,Permute outcome,-0.0614533175014242,-0.070333284652784,0.0674815234993325,0.0879120879120879
+null envelope,Deepening contrast,Shuffle intensity,-0.0960383317854355,-0.0829562899327925,0.068242358470288,0.0129870129870129
+null envelope,Deepening contrast,Permute vulnerability,-0.0960383317854355,-0.0844149429268752,0.063106588482271,0.0159840159840159
+null envelope,Deepening contrast,Permute outcome,-0.0960383317854355,-0.0762254189949933,0.0676401065296485,0.0089910089910089

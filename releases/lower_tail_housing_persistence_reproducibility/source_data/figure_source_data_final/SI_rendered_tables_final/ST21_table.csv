@@ -1,0 +1,9 @@
+Term,Included in frozen relation,Estimated using,France used in estimation
+Intercept,Yes,Singapore + Ireland training cells,No
+X,Yes,Singapore + Ireland training cells,No
+N = 1 - lambda,Yes,Singapore + Ireland training cells,No
+delta,Yes,Singapore + Ireland training cells,No
+X*N,Yes,Singapore + Ireland training cells,No
+X*delta,Yes,Singapore + Ireland training cells,No
+N*delta,Yes,Singapore + Ireland training cells,No
+X*N*delta,Yes,Singapore + Ireland training cells,No

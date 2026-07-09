@@ -1,0 +1,29 @@
+{
+ "title": "Early warning of durable lower-tail state conversion in urban housing markets",
+ "creators": [
+ {
+ "name": "Zhou, Xi-Yin"
+ },
+ {
+ "name": "Qiu, Shuntian"
+ }
+ ],
+ "description": "This archive supports the study Early warning of durable lower-tail state conversion in urban housing markets. It contains derived source-data tables, figure source data, provenance notes, compact reproducibility scripts, final figures, file inventories and checksums. Raw official transaction archives, restricted raw records, address-level identifiers and non-redistributable listing-level files are not redistributed.",
+ "license": "MIT",
+ "upload_type": "software",
+ "access_right": "open",
+ "keywords": [
+ "housing markets",
+ "lower-tail persistence",
+ "early warning",
+ "urban inequality",
+ "reproducibility"
+ ],
+ "related_identifiers": [
+ {
+ "identifier": "https://github.com/no838/exposure-escape-deepening-housing",
+ "relation": "isSupplementTo",
+ "scheme": "url"
+ }
+ ]
+}

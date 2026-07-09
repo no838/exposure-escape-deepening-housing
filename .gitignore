@@ -4,3 +4,4 @@ __pycache__/
 outputs/*.tmp
 *.log
 .generated_by_top_journal_public_release
+lower_tail_housing_persistence_reproducibility.zip

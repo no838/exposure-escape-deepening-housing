@@ -1,18 +1,25 @@
-# Lower-tail housing persistence reproducibility package
+# Early warning of durable lower-tail state conversion in urban housing markets
 
-This public archive contains derived source data, figure source data, final figure-rendering scripts, figure files and reproducibility metadata for the lower-tail housing persistence analysis.
+This public archive contains derived source data, figure source data, provenance notes, final figures and compact reproducibility scripts for the study **Early warning of durable lower-tail state conversion in urban housing markets**.
 
-Raw official transaction archives, restricted raw records and non-redistributable listing-level source files are not included. Derived tables needed for the figures and supplementary diagnostics are included under `source_data/`.
+## Contents
 
-Repository: https://github.com/no838/exposure-escape-deepening-housing
-Release tag: reproducibility-release
+- `source_data/`: derived source-data tables, provenance notes and data-scale summaries.
+- `figures/main/`: final main-figure files in portable formats.
+- `figures/supplementary/`: supplementary figure files.
+- `code/`: compact verification and figure-check scripts.
+- `MANIFEST.csv` and `SHA256SUMS.txt`: file inventory and checksums.
+- `EXCLUSIONS.csv`: non-redistributed material and reasons.
 
-## Minimal reproduction
-
-Install dependencies with:
+## Reproduce compact figure checks
 
 ```bash
 pip install -r requirements.txt
+python code/run_reproduce_all_figures.py
 ```
 
-The `code/` directory contains the final figure-rendering and source-check scripts used by the current author package.
+The scripts use derived source data only. They do not require or redistribute restricted raw listing records, address-level identifiers, raw official transaction archives or non-redistributable listing-level files.
+
+## DOI
+
+Zenodo DOI: https://doi.org/10.5281/zenodo.21207147

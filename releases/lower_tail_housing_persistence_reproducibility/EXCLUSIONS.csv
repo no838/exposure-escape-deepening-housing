@@ -1,5 +1,7 @@
-path,reason
-01_manuscript/,article DOCX/PDF files retained only in local author package
-02_SI_Appendix/,SI DOCX/PDF files retained only in local author package
-07_submission_materials/cover_letter*,private correspondence excluded
-raw official archives,not redistributed
+excluded_material,reason
+raw official transaction archives,provider-controlled or non-redistributable source records
+address-level identifiers,privacy and redistribution boundary
+restricted raw listing records,not licensed for redistribution
+local processing caches and intermediate files,not required for derived-source reproducibility
+manuscript submission files and cover letters,journal-facing material is not part of the public code/data archive
+internal QA render folders,"author-side audit material, not part of the public release"

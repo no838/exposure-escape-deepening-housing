@@ -1,0 +1,7 @@
+Gate,Gate state,Histories,Persistent 3+ count,Persistent 3+ share
+Immediate repeat,positive,1001,735,0.7342657342657343
+Immediate repeat,negative,650,43,0.06615384615384616
+Any repeat,positive,1140,778,0.6824561403508772
+Any repeat,negative,511,0,0.0
+Re-entry after gap,positive,354,129,0.3644067796610169
+Re-entry after gap,negative,1297,649,0.5003855050115652

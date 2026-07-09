@@ -1,8 +1,0 @@
-model_label,model_family,train_cells,test_cells,france_mae,france_rmse,france_bias,pred_min,pred_max,out_of_range_count,note,readable_label,delta_mae_vs_full
-X + N + delta (full g),trained_transfer,104.0,66,0.011558,0.018383,-0.0016,0.046395,0.219014,0.0,headline frozen relation with all centred interactions,Full pathway,0.0
-X + N,trained_transfer,104.0,66,0.02145,0.030177,0.005334,0.07085,0.186914,0.0,main effects plus XN interaction,Exposure + non-escape,0.009892
-X + delta,trained_transfer,104.0,66,0.018361,0.026826,0.005343,0.062431,0.213747,0.0,main effects plus Xdelta interaction,Exposure + deepening,0.006802999999999998
-N + delta,trained_transfer,104.0,66,0.018547,0.025175,-0.001932,0.04829,0.20524,0.0,main effects plus Ndelta interaction,Non-escape + deepening,0.006989
-Aggregate Markov,direct_benchmark,,66,0.030752,0.036415,-0.027058,,,,aggregate stay-probability direct benchmark,Aggregate Markov,0.019194000000000003
-Smoothed unit Markov,direct_benchmark,,66,0.043828,0.062733,-0.01524,,,,smoothed unit retention direct benchmark,Unit Markov,0.03227
-X only (trained exposure transfer),trained_transfer,104.0,66,0.047436,0.059791,0.020437,0.048412,0.187458,0.0,intercept plus training-centred X,Exposure only,0.035878

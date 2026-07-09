@@ -1,0 +1,8 @@
+Model or component set,France MAE,Delta MAE vs full pathway
+Full pathway,0.011558,0.0
+Exposure + non-escape,0.02145,0.009892
+Exposure + deepening,0.018361,0.0068029999999999
+Non-escape + deepening,0.018547,0.006989
+Aggregate Markov,0.030752,0.019194
+Unit Markov,0.043828,0.03227
+Exposure only,0.047436,0.035878
